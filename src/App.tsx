@@ -519,6 +519,40 @@ Completed an associate degree before transferring to the University of Houston�
 Work Experience
 </h2>
 
+{/* T-Mobile 2 */}
+<div className="relative pl-14">
+
+<div className="absolute left-3 -translate-x-1/2 top-4 w-4 h-4 bg-cyan-400 rounded-full shadow-[0_0_10px_#22d3ee]"></div>
+
+<motion.div
+className={`${card} p-6`}
+initial={{ opacity: 0, y: 40 }}
+whileInView={{ opacity: 1, y: 0 }}
+transition={{ duration: 0.6 }}
+viewport={{ once: true }}
+>
+
+<div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
+  <h3 className="text-xl font-semibold">
+    Sr. Mobile Expert
+  </h3>
+
+  <span className="text-sm text-gray-400 sm:text-right">
+    2026 – Present
+  </span>
+</div>
+
+<p className="text-cyan-400 mb-3">
+T-Mobile
+</p>
+
+<p className="text-gray-400">
+Utilize both Customer Care and retail systems to deliver comprehensive customer support, resolve complex technical and account-related issues, and provide end-to-end solutions. Focus on enhancing the overall customer experience through advanced troubleshooting, cross-platform system navigation, and customer advocacy.
+</p>
+
+</motion.div>
+
+</div>
 {/* T-Mobile */}
 
 <div className="relative pl-14">
@@ -539,7 +573,7 @@ viewport={{ once: true }}
   </h3>
 
   <span className="text-sm text-gray-400 sm:text-right">
-    2019 – Present
+    2019 – 2026
   </span>
 </div>
 
@@ -576,7 +610,7 @@ viewport={{ once: true }}
   </h3>
 
   <span className="text-sm text-gray-400 sm:text-right">
-    2018-2020
+    2018 - 2020
   </span>
 </div>
 
@@ -585,7 +619,7 @@ Best Buy
 </p>
 
 <p className="text-gray-400">
-Maintained accurate tracking of technical inventory and developed strong familiarity with consumer electronics and hardware systems.
+Utilized inventory management systems to track consumer electronics, maintain accurate product records, and support daily warehouse operations. Developed a strong understanding of computer hardware, electronic devices, and inventory control while demonstrating attention to detail, organizational skills, and problem-solving abilities.
 </p>
 
 </motion.div>
